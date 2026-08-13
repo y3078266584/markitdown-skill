@@ -1,0 +1,5 @@
+﻿interface:
+  display_name: "MarkItDown"
+  short_description: "Convert binary files to Markdown for reading"
+  brand_color: "#10B981"
+  default_prompt: "Use $markitdown-skill to convert PDF, Word, Excel, PPT, images, audio, etc. to Markdown for reading."
